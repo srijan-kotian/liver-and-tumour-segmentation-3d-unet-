@@ -1,0 +1,46 @@
+
+# ========================
+# DATASETS (Too large for git)
+# ========================
+LITS17/
+LITS17_CLEAN_H5/
+LITS17_VAL/
+*.nii
+*.nii.gz
+*.h5
+*.hdf
+*.hdf5
+*.hd5
+
+# ========================
+# CHECKPOINTS & LOGS
+# ========================
+checkpoints/
+*.pytorch
+
+# ========================
+# PYTHON
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# ========================
+# ENV & IDE
+# ========================
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ========================
+# TEMP FILES
+# ========================
+*.log
+.DS_Store
+Thumbs.db
+
